@@ -1,0 +1,20 @@
+[project]
+name = "radar-do-9"
+version = "0.1.0"
+description = "Plataforma de apoio ao scouting de centroavantes subvalorizados"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests", "backend/tests"]
+pythonpath = ["."]
+
+[tool.coverage.run]
+branch = true
+source = ["backend"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+

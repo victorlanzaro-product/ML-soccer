@@ -1,0 +1,52 @@
+name: Bug report
+description: Relate um comportamento reproduzível no Radar do 9.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Não inclua vulnerabilidades, segredos, dados pessoais ou dados protegidos.
+        Para segurança, consulte SECURITY.md.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Resumo
+      description: O que aconteceu e qual era o comportamento esperado?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reprodução
+      description: Liste passos mínimos, comando/URL e fixture ou versão usada.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidência
+      description: Inclua logs seguros, mensagem de erro e resultado observado.
+  - type: input
+    id: environment
+    attributes:
+      label: Ambiente
+      description: OS, Python/Node/npm e versão do dataset/ranking, se aplicável.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Frontend
+        - Backend/API
+        - Dados/fixture
+        - Contrato/OpenAPI
+        - Documentação
+        - Outro
+    validations:
+      required: true

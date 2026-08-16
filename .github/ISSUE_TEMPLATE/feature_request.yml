@@ -1,0 +1,38 @@
+name: Feature request
+description: Proponha uma melhoria alinhada ao escopo e aos contratos do Radar do 9.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou necessidade
+      description: Que decisão ou fluxo do usuário esta proposta melhora?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+      description: Descreva o comportamento esperado, incluindo estados e limitações.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Escopo e impacto
+      description: Indique ACs, contratos, dados, UI ou decisões afetados.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidência ou contexto
+      description: Inclua links para documentos fonte, exemplos sintéticos ou resultados observados.
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Restrições reconhecidas
+      options:
+        - label: A proposta não exige dados reais sem fonte/licença aprovada.
+        - label: A proposta preserva proveniência fail-closed e missingness explícito.
+        - label: A proposta não depende de scraping não autorizado ou segredos versionados.

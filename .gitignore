@@ -1,0 +1,40 @@
+# Operating systems and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.maestri/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.eslintcache
+*.tsbuildinfo
+npm-debug.log*
+frontend/test-results/
+frontend/playwright-report/
+
+# Local data and analytical artifacts
+*.duckdb
+*.duckdb.wal
+*.parquet
+artifacts/
